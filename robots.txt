@@ -1,0 +1,3 @@
+# Allow everything except the private /cousins/ folder.
+User-agent: *
+Disallow: /cousins/
