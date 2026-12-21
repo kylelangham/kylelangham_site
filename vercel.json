@@ -1,4 +1,19 @@
 {
+  "headers": [
+    {
+      "source": "/cousins/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive, nosnippet"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        }
+      ]
+    }
+  ]
   "trailingSlash": false,
   "rewrites": [
     { "source": "/notre-dame-boards", "destination": "https://nd-trends.vercel.app/" },
